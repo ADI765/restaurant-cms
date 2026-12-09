@@ -1,0 +1,11 @@
+config/db.php
+config/google_auth.php
+gen-key.php
+uploads/*
+!uploads/.gitkeep
+uploads/reviews/*
+!uploads/reviews/.gitkeep
+*.sql.gz
+.DS_Store
+Thumbs.db
+
